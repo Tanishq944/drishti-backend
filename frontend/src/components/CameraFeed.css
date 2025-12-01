@@ -1,0 +1,130 @@
+body {
+  background: linear-gradient(180deg, #021a33, #01213a);
+  font-family: "Segoe UI", Roboto, sans-serif;
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.camera-container {
+  margin-top: 40px;
+}
+
+.main-title {
+  font-size: 2rem;
+  color: #00baff;
+  margin-bottom: 20px;
+}
+
+.controls {
+  margin-bottom: 20px;
+}
+
+.start-btn,
+.stop-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  margin: 0 10px;
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
+}
+
+.start-btn {
+  background-color: #28a745;
+}
+
+.stop-btn {
+  background-color: #dc3545;
+}
+
+.start-btn:disabled,
+.stop-btn:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+.error-msg {
+  color: #ff5b5b;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.video-box {
+  border: 2px dashed #00baff;
+  border-radius: 12px;
+  width: 640px;
+  height: 360px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ccc;
+}
+
+.stats-box {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 20px;
+  width: 640px;
+  margin: 30px auto;
+  box-shadow: 0 8px 20px rgba(0, 255, 255, 0.1);
+}
+
+.stats-box h2 {
+  color: #00e0ff;
+  margin-bottom: 20px;
+}
+
+.stats-grid {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.stat-card {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  border-radius: 12px;
+  flex: 1;
+  transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: scale(1.05);
+}
+
+.icon {
+  font-size: 1.8rem;
+}
+
+.stat-card h3 {
+  margin-top: 10px;
+  color: #00e0ff;
+}
+
+.timestamp {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+.video-container {
+  position: relative;
+  width: 640px;
+  height: 480px;
+}
+
+.video-feed {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+}
+
+.overlay-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
